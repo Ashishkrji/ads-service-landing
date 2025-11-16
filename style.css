@@ -1,0 +1,177 @@
+/* Hero section enhancements */
+.hero-gradient {
+    background: linear-gradient(135deg, #4267B2 0%, #DB4437 50%, #8a3ab9 100%);
+}
+
+.hero-card {
+    backdrop-filter: blur(10px);
+    background     : rgba(255, 255, 255, 0.15);
+    border         : 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Service cards hover effect */
+.service-card {
+    transition   : all 0.3s ease;
+    border-radius: 15px;
+    overflow     : hidden;
+}
+
+.service-card:hover {
+    transform : translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Stats section */
+.stats-number {
+    font-size              : 2.5rem;
+    font-weight            : 700;
+    background             : linear-gradient(135deg, #4267B2, #DB4437);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Testimonial section */
+.testimonial-card {
+    border-radius: 15px;
+    transition   : all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Pricing cards */
+.pricing-card {
+    border-radius: 15px;
+    transition   : all 0.3s ease;
+    position     : relative;
+    overflow     : hidden;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+}
+
+.pricing-card.featured {
+    border    : 2px solid #4267B2;
+    box-shadow: 0 10px 30px rgba(66, 103, 178, 0.2);
+}
+
+.pricing-badge {
+    position     : absolute;
+    top          : -12px;
+    right        : 20px;
+    background   : #4267B2;
+    color        : white;
+    padding      : 5px 15px;
+    font-size    : 0.8rem;
+    border-radius: 20px;
+    font-weight  : 600;
+}
+
+/* CTA section */
+.cta-gradient {
+    background: linear-gradient(135deg, #4267B2 0%, #DB4437 100%);
+}
+
+/* Contact form */
+.contact-card {
+    border-radius: 15px;
+    box-shadow   : 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+.footer-link {
+    transition: all 0.2s ease;
+}
+
+.footer-link:hover {
+    color    : #4267B2 !important;
+    transform: translateX(5px);
+}
+
+.social-icon {
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-5px) scale(1.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+
+    .stats-number {
+        font-size: 2rem;
+    }
+
+    .pricing-card.featured::before {
+        top      : -10px;
+        right    : 10px;
+        font-size: 0.7rem;
+    }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity  : 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity  : 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.delay-1 {
+    animation-delay: 0.1s;
+}
+
+.delay-2 {
+    animation-delay: 0.2s;
+}
+
+.delay-3 {
+    animation-delay: 0.3s;
+}
+
+/* Form styling */
+.form-control,
+.form-select {
+    padding      : 12px 15px;
+    border-radius: 8px;
+    border       : 1px solid #e1e5e9;
+    transition   : all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #4267B2;
+    box-shadow  : 0 0 0 0.25rem rgba(66, 103, 178, 0.25);
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight  : 600;
+    padding      : 10px 20px;
+    transition   : all 0.3s ease;
+}
+
+.btn:hover {
+    transform : translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Section spacing */
+section {
+    scroll-margin-top: 80px;
+}
